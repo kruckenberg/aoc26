@@ -2,7 +2,7 @@ export async function readInput(day: number): Promise<string> {
   const relativePath = `../../input/day${String(day).padStart(2, "0")}.txt`;
   const pathToData = new URL(relativePath, import.meta.url);
 
-  return Bun.file(pathToData).text()
+  return Bun.file(pathToData).text();
 }
 
 export async function readInputAsArray(day: number): Promise<string[]> {
